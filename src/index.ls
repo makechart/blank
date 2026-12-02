@@ -1,7 +1,7 @@
 module.exports =
   pkg:
     name: \blank, version: \0.0.1
-    extend: name: \@makechart/base
+    extend: {name: \@makechart/base, version: "^0.2.2"}
     dependencies: []
 
   init: ({root, context, pubsub}) ->
